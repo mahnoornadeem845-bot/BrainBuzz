@@ -577,7 +577,7 @@ body {
         flex: 1;
     }
 
-    /* Categories */
+       /* Categories */
     #categories-section {
         grid-template-columns: 1fr;
         padding: 20px;
@@ -586,8 +586,9 @@ body {
 
     .categories {
         width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
     }
-
     /* Quiz */
     .quiz-container {
         width: 95%;

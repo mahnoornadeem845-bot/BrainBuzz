@@ -1,3 +1,4 @@
+
 // ===================================
 // 1. QUIZ QUESTIONS DATA
 // ===================================
@@ -318,6 +319,13 @@ categoryName.textContent = selectedQuiz
 function showQuestion() {
 
     clearInterval(countdown);
+
+    // Clear the previous answer message
+    const messageElement = document.querySelector(".answer-message");
+
+    if (messageElement) {
+        messageElement.textContent = "";
+    }
 
     answered = false;
 
