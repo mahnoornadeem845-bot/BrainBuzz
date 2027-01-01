@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>BrainBuzz | Quiz</title>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="navigation">
+            <p id="logo">🧠BrainBuzz</p>
+
+            <div class="nav-links">
+                <a href="index.html" id="home">Home</a>
+                <a href="categories.html" id="categories">Categories</a>
+                <a href="quiz.html" id="quiz">Quiz</a>
+                <a href="about.html" id="about">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Quiz Container -->
+    <main class="quiz-container">
+
+        <!-- Category and Timer -->
+        <div class="quiz-header">
+            <h3 id="category-name">Mixed Quiz</h3>
+
+            <div class="timer">
+                ⏱ Time Left:
+                <span id="timer">30</span>s
+            </div>
+        </div>
+
+        <!-- Question -->
+        <div class="question-card">
+
+            <p id="question-number">Question 1 of 3</p>
+
+            <h2 id="question-text">Loading Question...</h2>
+
+            <!-- Options -->
+            <div class="options" id="options-container">
+            </div>
+
+        </div>
+
+        <!-- Next Button -->
+        <button id="next-btn" type="button">
+            Next Question ➜
+        </button>
+
+    </main>
+
+    <script src="quiz.js" defer></script>
+
+</body>
+</html>

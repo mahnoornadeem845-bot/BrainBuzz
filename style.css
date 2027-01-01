@@ -1,0 +1,661 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F7F3EB;
+}
+#navbar {
+    background-color: #202044;
+}
+.navigation{
+     min-height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.navigation a{
+ font-size: 20px;
+ font-style: normal;
+  color: white;
+ text-decoration: none;
+    transition: 0.3s;
+ 
+ 
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+#logo{
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+   .navigation a:hover {
+    color: #C18B52;
+    transform: translateY(-5px);
+    display: inline-block;
+}
+#hero-section {
+    min-height: 500px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    width: 50%;
+    padding-top: 10px;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 15px;
+}
+.hero {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 18px;
+    color: rgb(158, 32, 53);
+    background-color: #202044;
+}
+.hero-content h1 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    padding-top: 40px;
+    font-size: 80px;
+color: #202044;
+font-weight: bold;
+}
+
+.hero-content h2 {
+    margin-bottom: 10px;
+     font-size: 30px;
+font-weight: bold;
+color:#202044;
+padding-left: 100px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+    font-size: 29px;
+    font-weight: 200;
+    color: #202044;
+    padding-top: 10px;
+    padding-left: 100px;
+}
+
+#start-btn {
+    display: inline-block;
+    background-color: #202044;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 40px;
+    margin-left: 70px;
+} 
+
+#features {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 30px 50px;
+}
+
+.dive {
+    background-color: #202044;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.dive h3 {
+    font-size: 20px;
+    
+    color: white;
+} 
+h1{
+    text-align: center;
+    padding: 25px;
+}
+#categories-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    
+
+}
+#categories-section a{
+    text-decoration: none;
+}
+.categories{
+    background-color: #202044;
+     color: #F7F3EB;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+   display: flex;
+    flex-direction: column;
+    width: 280px;
+    height: 150px;
+    border-radius: 20px;
+    padding: 15px;
+  
+}
+.categories h2{
+  font-size: 25px;
+    color: #F7F3EB;
+    padding-top: 15px;
+       text-align: center;
+    }
+    .categories p{
+font-size: 25px;
+ color: #F7F3EB;
+    padding-top: 5px;
+       text-align: center;
+    }
+    .categories h5{
+        font-size: 16px;
+        padding-bottom: 10px;
+        color: #F7F3EB;
+        text-align: center;
+        padding-top: 10px;
+    }
+    /* Quiz Container */
+.quiz-container {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+/* Quiz Header */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.quiz-header h3 {
+    color: #202044;
+    font-size: 24px;
+}
+
+/* Timer */
+.timer {
+    background-color: #202044;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+/* Question Card */
+.question-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Question Number */
+#question-number {
+    color: #C18B52;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Question */
+#question-text {
+    color: #202044;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* Options */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.option {
+    background-color: #F7F3EB;
+    color: #202044;
+    border: 2px solid #4B087E;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 17px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover:not(:disabled) {
+    background-color: #E9DDF2;
+}
+
+/* Correct Answer */
+.option.correct {
+    background-color: #DCFCE7;
+    border-color: #16A34A;
+    color: #166534;
+}
+
+/* Wrong Answer */
+.option.wrong {
+    background-color: #FEE2E2;
+    border-color: #DC2626;
+    color: #991B1B;
+}
+
+/* Disabled Options */
+.option:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* Next Button */
+#next-btn {
+    background-color: #4B087E;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+#next-btn:hover {
+    background-color: #202044;
+}
+/* About Section */
+#about-section {
+    padding: 40px 50px;
+}
+
+/* About Heading */
+.about-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-heading h1 {
+    font-size: 40px;
+    color: #202044;
+    margin-bottom: 12px;
+}
+
+.about-heading p {
+    font-size: 22px;
+    color: #202044;
+}
+
+/* Image and Content */
+.about-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* About Image */
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    border-radius: 18px;
+}
+
+/* About Description */
+.about-bbuzz {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-bbuzz p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #202044;
+    margin-bottom: 18px;
+}
+
+/* Features */
+#about-features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px 50px;
+}
+
+.about-dive {
+    background-color: #202044;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-dive h3 {
+    font-size: 20px;
+    color: white;
+}
+
+.about-dive p {
+    font-size: 16px;
+    color: white;
+    padding-top: 12px;
+}
+
+/* Bottom Section */
+.bottom {
+    text-align: center;
+    padding: 35px 20px 55px;
+}
+
+.bottom h2 {
+    font-size: 30px;
+    color: #202044;
+    margin-bottom: 15px;
+}
+
+.bottom p {
+    font-size: 18px;
+    color: #202044;
+    margin-bottom: 25px;
+}
+
+.bottom a {
+    display: inline-block;
+    background-color: #202044;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.bottom a:hover {
+    background-color: #202044;
+}
+
+/* Responsive Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Prevent Horizontal Scrolling */
+body {
+    overflow-x: hidden;
+}
+
+/* All sections fit their screen */
+* {
+    box-sizing: border-box;
+}@media (max-width: 768px) {
+
+    /* Navbar */
+    .navigation {
+        padding: 15px 25px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Home Hero Section */
+    #hero-section {
+        min-height: auto;
+        padding: 35px 25px;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .hero-content {
+        width: 50%;
+    }
+
+    .hero-image {
+        width: 45%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        padding-top: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 24px;
+        padding-left: 0;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+        padding-left: 0;
+    }
+
+    /* Home Features */
+    #features {
+        flex-wrap: wrap;
+        padding: 25px;
+    }
+
+    .dive {
+        flex: 1 1 calc(50% - 30px);
+    }
+
+    /* Categories */
+    #categories-section {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px;
+    }
+
+    /* Quiz */
+    .quiz-container {
+        width: 90%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    /* About */
+    .about-main {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-bbuzz {
+        width: 100%;
+    }
+
+    #about-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+@media (max-width: 480px) {
+
+    /* Navbar */
+    .navigation {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    #logo {
+        font-size: 27px;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 15px;
+    }
+
+    /* Home Hero */
+    #hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+        padding-top: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+        padding: 0;
+    }
+
+    .hero-content p {
+        font-size: 19px;
+        padding: 10px 0;
+    }
+
+    #start-btn {
+        margin-top: 20px;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+
+    /* Home Features */
+    #features {
+        flex-direction: column;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .dive {
+        width: 100%;
+        flex: 1;
+    }
+
+    /* Categories */
+    #categories-section {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .categories {
+        width: 100%;
+    }
+
+    /* Quiz */
+    .quiz-container {
+        width: 95%;
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .quiz-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .quiz-header h3 {
+        font-size: 21px;
+    }
+
+    .question-card {
+        padding: 18px;
+    }
+
+    #question-text {
+        font-size: 20px;
+    }
+
+    .option {
+        width: 100%;
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    #next-btn {
+        width: 100%;
+    }
+
+    /* About */
+    #about-section {
+        padding: 25px 18px;
+    }
+
+    .about-heading h1 {
+        font-size: 29px;
+    }
+
+    .about-heading p {
+        font-size: 18px;
+    }
+
+    .about-bbuzz {
+        padding: 20px;
+    }
+
+    .about-bbuzz p {
+        font-size: 16px;
+    }
+
+    #about-features {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .bottom h2 {
+        font-size: 25px;
+    }
+
+    .bottom p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+}
